@@ -5,4 +5,5 @@ target/
 .claude.json
 .mcp.json
 
-
+# Nix build
+result
